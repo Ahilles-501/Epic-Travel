@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="./css/reset.css">
+	<link rel="stylesheet" href="./css/style.css">
+	<link rel="stylesheet" href="./css/media-tablet.css">
+	<link rel="stylesheet" href="./css/media-mabail.css">
+	<link rel="icon" type="image/x-icon" href="./img/favicon/favicon.svg">
+	<link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
+	<title>Контакты - Epic Travel</title>
+</head>
+
+<body class="sticky-footer">
+
+	<!-- --------- header-------------------->
+
+	<header class="header" id="header">
+		<div class="header-container">
+			<nav class="nav">
+				<a href="index.html">
+					<img src="./img/epic.svg" alt="Epic Travel">
+					<img src="./img/travel.svg" alt="Epic Travel">
+				</a>
+
+				<ul class="nav-list">
+					<li class="nav-list-item"><a href="index.html">Главная</a></li>
+					<li class="nav-list-item"><a href="tours.html">Туры</a></li>
+					<li class="nav-list-item"><a href="about.html">О компании</a></li>
+					<li class="nav-list-item"><a class="active" href="contacts.html">Контакты</a></li>
+				</ul>
+
+				<button id="btn-mobile-nav" class="btn-mobile-nav" type="button">
+					<img id="mobile-nav-img" src="./img/icons/open-mobile-nav.svg" alt="Open nav">
+				</button>
+			</nav>
+		</div>
+	</header>
+
+	<!----------- Mobile Navigation --------->
+
+	<section class="mobile-nav" id="mobile-nav">
+		<h2 class="visually-hidden">Мобильная навигация</h2>
+		<ul class="mobile-nav-list">
+			<li class="nav-list-item"><a href="index.html">Главная</a></li>
+			<li class="nav-list-item"><a href="tours.html">Туры</a></li>
+			<li class="nav-list-item"><a href="about.html">О компании</a></li>
+			<li class="nav-list-item"><a href="contacts.html">Контакты</a></li>
+		</ul>
+	</section>
+
+	<!-------------- Main Content ------------>
+
+	<main class="contacts-page">
+		<div class="container">
+			<h1 class="title-1">Контакты</h1>
+
+			<!--------- Form ----------->
+			<div class="contacts-content">
+				<form class="form-wrapper">
+
+					<h3 class="title-3">Заявка на подбор тура</h3>
+
+					<section class="form-group">
+						<h4 class="title-4">Личные данные</h4>
+						<div class="input-wrapper">
+							<input class="input" placeholder="Введите имя" name="name" type="text">
+							<input class="input input-50" placeholder="Телефон" name="tel" type="tel">
+							<input class="input input-50" placeholder="Email" name="email" type="email">
+						</div>
+					</section>
+
+					<section class="form-group">
+						<h4 class="title-4">Количество человек для тура</h4>
+
+						<ul class="radio-list">
+							<li>
+								<label>
+									<input type="radio" class="real-radio visually-hidden" name="number" value="2-4">
+									<span class="fake-radio"></span>
+									2 - 4 человека
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="radio" class="real-radio visually-hidden" name="number" value="5-10">
+									<span class="fake-radio"></span>
+									5 - 10 человек
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="radio" class="real-radio visually-hidden" name="number" value="11+">
+									<span class="fake-radio"></span>
+									11 человек и более
+								</label>
+							</li>
+						</ul>
+					</section>
+
+
+					<section class="form-group">
+						<h4 class="title-4">Какие направления вам интересны</h4>
+
+						<ul class="checkbox-list">
+							<li>
+								<label>
+									<input type="checkbox" class="real-checkbox visually-hidden" name="option-1">
+									<span class="fake-checkbox"></span>
+									Трекинг туры, походы по горам и пересеченной местности.
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="checkbox" class="real-checkbox visually-hidden" name="option-2">
+									<span class="fake-checkbox"></span>
+									Восхождения на вершины.
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="checkbox" class="real-checkbox visually-hidden" name="option-3">
+									<span class="fake-checkbox"></span>
+									Экзотические джунгли, вулканы.
+								</label>
+							</li>
+							<li>
+								<label>
+									<input type="checkbox" class="real-checkbox visually-hidden" name="option-4">
+									<span class="fake-checkbox"></span>
+									Комбинированные: море, горы, города, лес.
+								</label>
+							</li>
+						</ul>
+					</section>
+
+					<button class="submit-btn" type="submit">Отправить заявку</button>
+
+				</form>
+
+				<!--------- Adress -------->
+
+				<section class="adress-wrapper">
+					<div class="adress-grup">
+						<h3 class="title-3">Телефон и адрес</h3>
+
+						<address>
+							<ul class="adress-list">
+								<li><img src="./img/icons/tel.svg" alt="Телефон"> +7 (905) 456-12-34</li>
+								<li><img src="./img/icons/email.svg" alt="Email"> info@epictravel.ru</li>
+								<li><img src="./img/icons/location.svg" alt="Адрес"> г. Москва, Рязанский проспект
+									54,офис 112.</li>
+							</ul>
+						</address>
+					</div>
+
+					<div class="adress-grup">
+						<h3 class="title-3">Карта</h3>
+						<!--<img src="./img/contacts/map.jpg" srcset="./img/contacts/map@2x.jpg 2x" alt="Карта">-->
+
+						<iframe class="yandex-map"
+							src="https://yandex.ru/map-widget/v1/?um=constructor%3Aad7f7cce470dd4a89586c57f4f6f448ab26c5d399c9df89c1ec882ff8e9223b1&amp;source=constructor&amp;scroll=false"
+							frameborder="0">
+						</iframe>
+
+
+						<!--<script type="text/javascript" charset="utf-8" async
+							src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Aad7f7cce470dd4a89586c57f4f6f448ab26c5d399c9df89c1ec882ff8e9223b1&amp;width=442&amp;height=325&amp;lang=ru_RU&amp;scroll=false"></script>
+
+
+						<iframe
+							src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2247.449807489657!2d37.79292717674336!3d55.71593477307056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x414ab59b3be61f9b%3A0x8e6799da30ecf98a!2z0KDRj9C30LDQvdGB0LrQuNC5INC_0YAuLCA1NCwg0JzQvtGB0LrQstCwLCAxMDkzNzc!5e0!3m2!1sru!2sru!4v1779726106333!5m2!1sru!2sru"
+							width="442" height="325" style="border:0;" allowfullscreen="" loading="lazy"
+							referrerpolicy="no-referrer-when-downgrade"></iframe>-->
+					</div>
+				</section>
+
+			</div>
+		</div>
+	</main>
+
+	<!-----------Footer ---------->
+
+	<footer class="footer">
+		<div class="container">
+			<div class="footer-row">
+				<div class="footer-copyright">
+					<span>2024 © ЭпикТрэвел.</span>
+					<span>Все права защищены</span>
+				</div>
+
+				<address class="footer-contacts">
+					<a href="tel:+79054561234" class="footer-phone">+7 (905) 456-12-34</a>
+					<a href="mailto:info@epictravel.ru" class="footer-email">info@epictravel.ru</a>
+					<p class="footer-addres">г. Москва, Рязанский проспект 54, офис 112</p>
+				</address>
+			</div>
+		</div>
+	</footer>
+
+	<script src="./js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,572 @@
+/* -------- Подключаю шрифты ------------ */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap');
+
+
+body {
+	font-family: "Manrope", sans-serif;
+	font-weight: 400;
+	font-size: 16px;
+	background-color: #085360;
+	color: #fff;
+}
+
+/* ---------- Сontainer -------------*/
+.container,
+.header-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 15px;
+}
+
+/* ----------- Прибить footer к низу страницы ------- */
+.sticky-footer {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+/* ---------- Заголовок второго уровня -------- */
+.title-2 {
+	font-size: 42px;
+	line-height: 1;
+	font-weight: 800;
+	max-width: 549px;
+}
+
+.title-2 span {
+	color: #00CEB5;
+}
+
+/* ---------- Заголовок третего уровня -------- */
+.title-3 {
+	font-size: 28px;
+	font-weight: 700;
+	color: #fff;
+}
+
+/* ---------- Заголовок четвертогого уровня -------- */
+.title-4 {
+	font-size: 20px;
+	font-weight: 700;
+	color: #fff;
+}
+
+/* ----------- Класс для скрытия контента -------- */
+.none {
+	display: none !important;
+}
+
+.visually-hidden {
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	white-space: nowrap;
+	width: 1px;
+}
+
+.no-scroll {
+	overflow-y: hidden;
+}
+
+/* ----------------------------------- Основные стили ----------------------------- */
+
+/* ------- header --------- */
+
+.header {
+	z-index: 19;
+	position: relative;
+	padding: 40px 0;
+}
+
+/* ---------- Nav ----------- */
+
+.nav {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 30px;
+	background-color: #ffffff24;
+	padding: 20px;
+	border-radius: 20px;
+}
+
+.nav-list {
+	display: flex;
+	align-items: center;
+	column-gap: 60px;
+}
+
+.nav-list-item a {
+	color: #fff;
+	padding: 5px;
+	text-transform: uppercase;
+	transition: color 0.2s ease-in;
+}
+
+.nav-list-item a.active {
+	color: #00CEB5;
+	border-bottom: 1px solid #00CEB5;
+}
+
+.btn-mobile-nav {
+	display: none;
+}
+
+.btn-mobile-nav img {
+	width: 34px;
+	height: 23px;
+}
+
+/* Mobail Nav */
+
+.mobile-nav {
+	display: none;
+	justify-content: center;
+
+	z-index: 9;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100vh;
+	padding-top: 100px;
+	background-color: #085360;
+}
+
+.mobile-nav.open {
+	display: flex;
+}
+
+.mobile-nav-list {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 30px;
+}
+
+.nav-list-item a {
+	font-size: 18px;
+}
+
+/* -------- Main-page ----------- */
+
+/* Promo */
+.promo {
+	display: flex;
+	align-items: center;
+	padding-left: 70px;
+	height: 500px;
+	background-color: #333;
+	background-image: url('./../img/promo/promo-bg.jpg');
+	color: #fff;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+	border-radius: 20px;
+}
+
+@media (-webkit-min-device-pixel-ratio: 2),
+(min-resolution: 192dpi) {
+	.promo {
+		background-image: url('./../img/promo/promo-bg@2x.jpg');
+	}
+}
+
+.promo-title {
+	font-size: 60px;
+	font-weight: 800;
+	margin-bottom: 10px;
+}
+
+.promo-sub-title {
+	font-size: 24px;
+}
+
+/* ----------- Main-content ---------- */
+
+.main-content {
+	flex-direction: column;
+	display: flex;
+	row-gap: 60px;
+	padding: 90px 0;
+}
+
+.content-row {
+	display: flex;
+	align-items: center;
+	column-gap: 50px;
+}
+
+.content-row.content-row-reverse {
+	flex-direction: row-reverse;
+}
+
+.content-img {
+	border-radius: 20px;
+	overflow: hidden;
+	flex-shrink: 0;
+}
+
+.content-text {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.content-text p {
+	font-size: 18px;
+	line-height: 1.8;
+}
+
+.content-text a {
+	color: #00CEB5;
+	text-decoration: underline;
+}
+
+/* ---------- Tours-page ---------- */
+
+.tours-page {
+	padding-top: 30px;
+	padding-bottom: 60px;
+}
+
+.title-1 {
+	font-size: 48px;
+	text-align: center;
+	margin-bottom: 60px;
+}
+
+.cards-wrapper {
+	display: flex;
+	flex-wrap: wrap;
+	column-gap: 30px;
+	row-gap: 60px;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	width: 370px;
+	border-radius: 20px;
+	border-bottom-left-radius: 8px;
+	border-bottom-right-radius: 8px;
+	transition: 0.3s ease-in;
+	transform: scale(1);
+}
+
+.card:hover {
+	transform: scale(1.04);
+	box-shadow: 0px 5px 25px 0px rgba(0, 207, 182, 0.50);
+}
+
+.card-img {
+	border-top-left-radius: 8px;
+	border-top-right-radius: 8px;
+	overflow: hidden;
+	margin-bottom: 20px;
+}
+
+.card-desc {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	gap: 10px;
+	padding-left: 20px;
+	padding-bottom: 20px;
+}
+
+.card-title-3 {
+	font-size: 20px;
+	font-weight: 800;
+	line-height: 1;
+}
+
+.card-desc-text {
+	height: 100%;
+}
+
+.card-desc-link a {
+	line-height: 1;
+	color: #00CEB5;
+	border-bottom: 1px solid #00CEB5;
+}
+
+/* ------------- About-us ------------ */
+
+.about-us-page {
+	padding-top: 30px;
+	padding-bottom: 60px;
+}
+
+.about-content {
+	max-width: 970px;
+	margin: 0 auto;
+}
+
+.about-content p {
+	font-size: 18px;
+	line-height: 1.8;
+}
+
+.about-content p+p {
+	margin-top: 30px;
+}
+
+.about-image {
+	margin-top: 40px;
+	margin-bottom: 40px;
+}
+
+.about-image img {
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+/* -------- Contacts-content -------- */
+
+.contacts-page {
+	padding-top: 30px;
+	padding-bottom: 60px;
+}
+
+.contacts-content {
+	display: flex;
+	justify-content: space-between;
+	gap: 100px;
+}
+
+.yandex-map {
+	width: 100%;
+	height: 375px;
+}
+
+/* Form */
+
+.form-wrapper {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	width: 600px;
+	border-radius: 8px;
+	color: rgb(0, 207, 182);
+	box-shadow: 0px 5px 25px 0px rgba(0, 207, 182, 0.50);
+	padding: 30px;
+}
+
+.form-group {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.input-wrapper {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.input {
+	width: 100%;
+	height: 50px;
+	border-radius: 7px;
+	padding: 14px 20px;
+	color: #fff;
+	border: 1px solid rgba(0, 207, 182, 0.50);
+}
+
+.input::placeholder {
+	color: rgba(0, 207, 182, 0.50);
+}
+
+.input:focus {
+	outline: none;
+}
+
+.input.input-50 {
+	flex: 1;
+}
+
+.radio-list,
+.checkbox-list {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.radio-list label,
+.checkbox-list label {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+}
+
+.radio-list label input,
+.checkbox-list label input {
+	flex-shrink: 0;
+}
+
+/* Custom radio-btn */
+
+.fake-radio {
+	flex-shrink: 0;
+	width: 20px;
+	height: 20px;
+	position: relative;
+	border-radius: 50%;
+	background-color: #fff;
+	border: 1px solid rgba(0, 207, 182, 0.50);
+}
+
+.fake-radio::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%) scale(0);
+	width: 11px;
+	height: 11px;
+	border-radius: 50%;
+	background-color: #085360;
+	transition: 0.2s ease-in;
+}
+
+.real-radio:checked+.fake-radio::after {
+	transform: translate(-50%, -50%) scale(1);
+}
+
+/* Custom Checkboxes */
+
+.fake-checkbox {
+	position: relative;
+	flex-shrink: 0;
+	width: 20px;
+	height: 20px;
+	background-color: #fff;
+	border-radius: 3px;
+	border: 1px solid rgba(0, 207, 182, 0.50);
+}
+
+.fake-checkbox::after {
+	content: "";
+	position: absolute;
+	width: 16px;
+	height: 13px;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%) scale(0);
+	background-image: url("./../img/icons/tick.svg");
+	background-repeat: no-repeat;
+	background-position: center;
+	transition: all 0.2s ease-in;
+}
+
+.real-checkbox:checked+.fake-checkbox::after {
+	transform: translate(-50%, -50%) scale(1);
+}
+
+/* Contacts button */
+.submit-btn {
+	border-radius: 6px;
+	width: 235px;
+	height: 50px;
+	background-color: #00CEB5;
+	color: #fff;
+	font-weight: 800;
+	font-size: 18px;
+	text-align: center;
+	padding: 12px 36px;
+	align-self: flex-start;
+	transition: 0.2s ease-in;
+}
+
+.submit-btn:hover {
+	background-color: #085360;
+	color: #00CEB5;
+	box-shadow: 0px 5px 25px 0px rgba(0, 207, 182, 0.50);
+}
+
+/* Adress */
+
+.adress-wrapper {
+	display: flex;
+	flex-direction: column;
+	gap: 60px;
+	padding: 30px;
+	border-radius: 8px;
+	box-shadow: 0px 5px 25px 0px rgba(0, 207, 182, 0.50);
+}
+
+.adress-grup {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.adress-grup iframe {
+	border-radius: 8px;
+}
+
+.adress-list {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.adress-list li {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.adress-list li img {
+	width: 20px;
+}
+
+/* ------------- Footer ------------ */
+
+.footer {
+	padding: 60px 0;
+	background-color: #ffffff24;
+	margin-top: auto;
+}
+
+.footer-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 30px;
+}
+
+.footer-copyright {
+	display: flex;
+	flex-direction: column;
+	font-size: 14px;
+	line-height: 1.8;
+}
+
+.footer-contacts {
+	display: flex;
+	flex-direction: column;
+	text-align: right;
+}
+
+.footer-phone {
+	font-size: 24px;
+	line-height: 1.5;
+	color: #fff;
+}
+
+.footer-email {
+	font-size: 14px;
+	color: #00CEB5;
+	margin-bottom: 10px;
+}
+
+.footer-addres {
+	font-size: 14px;
+	line-height: 1.5;
+}

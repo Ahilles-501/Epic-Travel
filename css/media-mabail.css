@@ -1,0 +1,110 @@
+/* Mobail */
+@media (max-width: 767px) {
+
+	.container {
+		width: 320px;
+	}
+
+	.title-2 {
+		font-size: 28px;
+	}
+
+	.nav {
+		flex-wrap: nowrap;
+		gap: 10px;
+	}
+
+	.nav-list {
+		display: none;
+	}
+
+	.promo {
+		justify-content: center;
+		padding-left: 0;
+	}
+
+	.promo-desc {
+		text-align: center;
+		align-self: flex-start;
+		padding-top: 40px;
+	}
+
+	.promo-title {
+		font-size: 24px;
+	}
+
+	.promo-sub-title {
+		font-size: 14px;
+	}
+
+	.main-content {
+		padding-top: 40px;
+		padding-bottom: 40px;
+		row-gap: 40px;
+	}
+
+	.content-row {
+		flex-direction: column;
+		border-radius: 10px;
+		row-gap: 20px;
+	}
+
+	.content-img {
+		flex-basis: 120px;
+	}
+
+	.content-column-on-mobile {
+		flex-direction: column !important;
+	}
+
+	.footer-row {
+		gap: 10px;
+	}
+
+
+	/* Tours */
+
+	.title-1 {
+		font-size: 28px;
+	}
+
+	.cards-wrapper {
+		row-gap: 20px;
+	}
+
+	.card {
+		width: 100%;
+	}
+
+	/* Aboat Us */
+
+	.about-content p+p {
+		margin-top: 14px;
+	}
+
+	.about-image {
+		margin-top: 20px;
+		margin-bottom: 20px;
+	}
+
+	.about-content p {
+		font-size: 14px;
+	}
+
+	/* Contacts */
+
+	.adress-wrapper {
+		gap: 40px;
+		padding: 15px;
+	}
+
+	.form-wrapper {
+		padding: 15px;
+	}
+
+	.input-wrapper {
+		flex-direction: column;
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+}
